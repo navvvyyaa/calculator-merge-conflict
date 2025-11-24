@@ -1,5 +1,5 @@
 def add(a, b):
-    print("Adding in FeatureA")
+    print("Merged version: FeatureA + FeatureB")
     return a + b
 
 def subtract(a, b):
