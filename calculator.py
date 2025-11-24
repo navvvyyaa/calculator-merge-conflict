@@ -1,5 +1,6 @@
 def add(a, b):
-    return a + b
+    print("Adding in FeatureB with extra logic")
+    return a + b + 10
 
 def subtract(a, b):
     return a - b
